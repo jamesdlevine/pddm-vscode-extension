@@ -20,7 +20,7 @@ packaged extension only; there is no source here.
 3. Open a project folder.
 
 The extension provisions its own private uv + Python 3.12 environment under
-`~/.pdd-vscode-extension/` on first activation and installs the `pdd-manager`
+`~/.pddm-vscode-extension/` on first activation and installs the `pdd-manager`
 wheel bundled inside the `.vsix`. There is no separate `pip install` step, and
 nothing is fetched from a Python package index for PDD Manager itself.
 
@@ -40,7 +40,7 @@ Order matters — the managed environment lives outside the extension directory
 and is not removed by uninstalling.
 
 1. Run **PDD: Reset All Extension Data** from the Command Palette
-   (`⇧⌘P` / `Ctrl+Shift+P`). This deletes `~/.pdd-vscode-extension/`.
+   (`⇧⌘P` / `Ctrl+Shift+P`). This deletes `~/.pddm-vscode-extension/`.
 2. Uninstall the extension from the Extensions view, or
    `code --uninstall-extension JamesDLevine.pddm-vscode-extension`.
 
@@ -48,7 +48,7 @@ If you uninstall first, the reset command goes away with it — remove the
 leftovers by hand:
 
 ```bash
-rm -rf ~/.pdd-vscode-extension
+rm -rf ~/.pddm-vscode-extension
 ```
 
 That directory holds only extension-managed state (uv, Python, virtualenvs,
